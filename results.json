@@ -1,0 +1,6 @@
+{
+    "model": "ViTFER (ResNet18 + TransformerEncoder)",
+    "dataset": "FER2013",
+    "test_accuracy": 0.6316522708275285,
+    "timestamp": "2026-01-26 22:08:18"
+}
